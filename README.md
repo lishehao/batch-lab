@@ -48,4 +48,6 @@ npm run build
 
 The production build is static. GitHub Actions tests, builds, and deploys `dist/` to GitHub Pages when `main` changes. The Vite base path is `/batch-lab/`.
 
-The source is available for inspection. No reuse license has been selected for this repository.
+## License
+
+MIT. See [LICENSE](./LICENSE).
